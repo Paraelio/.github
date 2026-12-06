@@ -1,2 +1,0 @@
-# .github
-Paraelio Tech description
