@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="../assets/paraelio-banner.svg" alt="Paraelio banner" width="100%">
+</div>
+
 # Paraelio
 
 **Independent software. Practical solutions. Open development.**
