@@ -1,104 +1,52 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Paraelio banner" width="100%">
+  <img src="../assets/paraelio-banner.svg" alt="Paraelio banner" width="100%">
 </div>
 
 # Paraelio
 
 **Independent software. Practical solutions. Open development.**
 
-Paraelio is an independent software development organization based in Brazil, dedicated to building accessible, efficient and reliable software.
+[Explore our projects](https://github.com/orgs/Paraelio/repositories) · [Contact](mailto:paraelio.tech@gmail.com)
 
-We develop applications, engineering tools and software infrastructure across multiple disciplines, connecting technical knowledge with practical applications.
+## About
 
-## Products
+Paraelio is an independent open-source software development organization based in Rio Grande, Brazil.
 
-### [Paraelio Music](https://github.com/Paraelio/music-player)
+Our mission is to turn technical knowledge into useful, accessible and reliable software. We build applications, engineering tools, libraries and infrastructure that address real problems, connecting software engineering with science, education and everyday use.
 
-A native YouTube Music desktop client for Linux, built to deliver a dedicated music experience without relying on a browser.
-
-- Native desktop interface built with C++ and Qt.
-- Music discovery, playback and library management.
-- Dynamic appearance and desktop integration.
-- Built-in software updates.
-
-[Repository](https://github.com/Paraelio/music-player) · [Download](https://github.com/Paraelio/music-player/releases/latest)
-
-### [Math2STL](https://github.com/Paraelio/Math2STL)
-
-From mathematical equations to physical models.
-
-Math2STL bridges mathematical computing, scientific visualization and digital fabrication through an integrated desktop and command-line application.
-
-- Explicit, parametric and implicit surface modeling.
-- Interactive 3D visualization and mathematical analysis.
-- STL generation for 3D printing.
-- DXF generation for laser cutting.
-- Custom mounting systems and physical model assembly.
-
-Designed for students, educators, researchers and digital fabrication enthusiasts.
-
-[Repository](https://github.com/Paraelio/Math2STL) · [Download](https://github.com/Paraelio/Math2STL/releases/latest)
-
-### [Axioma](https://github.com/Paraelio/axioma)
-
-Your LaTeX projects. Your infrastructure.
-
-A self-hosted LaTeX editing environment for academic writing, scientific research and technical documentation.
-
-- Browser-based LaTeX editor and PDF compilation.
-- Project and workspace management.
-- Document sharing and version history.
-- Self-hosted deployment with Docker.
-
-Designed to give users control over their documents, infrastructure and data.
-
-[Repository](https://github.com/Paraelio/axioma) · [Releases](https://github.com/Paraelio/axioma/releases)
-
-## Research & Development
-
-Beyond our existing products, we explore new approaches to software engineering, distributed systems and computational problems.
-
-| Project | Description | Status |
-| --- | --- | --- |
-| [Paraelio Sessions](https://github.com/Paraelio/sessions) | A decentralized synchronization engine for collaborative music listening. | Architecture & Planning |
-
-Experimental projects are developed independently and may evolve into standalone products, reusable libraries or infrastructure components.
+We choose technologies according to the problems we solve, rather than limiting ourselves to a particular language, platform or industry.
 
 ## Engineering Philosophy
 
 Our development is guided by five principles:
 
-- **Purpose** — Every product should address a meaningful problem.
-- **Simplicity** — Prefer straightforward solutions over unnecessary complexity.
+- **Purpose** — Build software that addresses meaningful problems.
+- **Simplicity** — Prefer clear, maintainable solutions over unnecessary complexity.
 - **Efficiency** — Respect computational resources and user infrastructure.
-- **Autonomy** — Reduce unnecessary dependencies and centralized services.
+- **Autonomy** — Give users control over their tools and data wherever possible.
 - **Openness** — Encourage transparency, collaboration and technical knowledge sharing.
 
-## Areas of Development
+We value usability, technical quality and long-term maintainability throughout the development process.
 
-- Native desktop applications
-- Mathematical and scientific computing
-- Digital fabrication
-- Academic productivity
-- Distributed systems and networking
-- Software infrastructure
-- Automation and developer tools
+## Research & Development
 
-We choose technologies according to the problems we solve, rather than limiting development to a particular language, platform or industry.
+We explore computational problems, software architecture and emerging technologies through experimentation and practical engineering.
+
+Research and experimental work may evolve into standalone applications, reusable libraries or infrastructure components. We aim to validate ideas through working prototypes, testing and documented results.
+
+## Explore Our Projects
+
+Discover our software, source code, documentation and releases in the [Paraelio repositories](https://github.com/orgs/Paraelio/repositories).
+
+Each project maintains its own documentation, licensing information, development status and contribution guidelines where available.
 
 ## Open Source & Collaboration
 
-We believe open-source software creates opportunities for learning, experimentation and better engineering.
+Open-source development creates opportunities for learning, experimentation and better engineering.
 
-Contributions are welcome through:
+We welcome contributions through software development, bug reports, feature proposals, testing, documentation, translations and technical discussions.
 
-- Software development.
-- Bug reports and feature proposals.
-- Testing and technical validation.
-- Documentation and translations.
-- Research and technical discussions.
-
-Explore our [repositories](https://github.com/orgs/Paraelio/repositories) to learn more about our projects and contribute.
+To get involved, explore our repositories and follow the contribution guidelines of the project you are interested in.
 
 ## Contact
 
